@@ -1,0 +1,14 @@
+
+> kamnarstvi-safar@0.1.0 dev
+> next dev -p 3100
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3100
+- Network:       http://192.168.1.127:3100
+✓ Ready in 1716ms
+
+○ Compiling / ...
+ GET / 200 in 4.8s (next.js: 4.0s, application-code: 767ms)
+ GET / 200 in 236ms (next.js: 14ms, application-code: 222ms)
+ GET / 200 in 215ms (next.js: 12ms, application-code: 203ms)
+[?25h
